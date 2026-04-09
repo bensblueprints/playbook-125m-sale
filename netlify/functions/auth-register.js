@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/auth-register.js","path":"/netlify/functions/auth-register.js","sha":"cdb9dd34be02057d3eb346c71f90f68c46c908be","mime_type":"application/javascript","size":2828,"site_id":"33603036-5bd7-436b-8db5-fe2a2430d499","deploy_id":"6981b74df81073c7e27ec965"}

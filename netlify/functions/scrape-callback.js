@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/scrape-callback.js","path":"/netlify/functions/scrape-callback.js","sha":"11767edb4707836d490c53e3309ca4de30f78004","mime_type":"application/javascript","size":3157,"site_id":"33603036-5bd7-436b-8db5-fe2a2430d499","deploy_id":"6981b74df81073c7e27ec965"}

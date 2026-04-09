@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/ghl-sync.js","path":"/netlify/functions/ghl-sync.js","sha":"d7bed16cb862fdeac76277a253b6059d3d3a14b6","mime_type":"application/javascript","size":4658,"site_id":"33603036-5bd7-436b-8db5-fe2a2430d499","deploy_id":"6981b74df81073c7e27ec965"}

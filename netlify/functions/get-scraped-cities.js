@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/get-scraped-cities.js","path":"/netlify/functions/get-scraped-cities.js","sha":"6e96dade6939daa331d7670acd0cb0c67d81f9b0","mime_type":"application/javascript","size":1849,"site_id":"33603036-5bd7-436b-8db5-fe2a2430d499","deploy_id":"6981b74df81073c7e27ec965"}
